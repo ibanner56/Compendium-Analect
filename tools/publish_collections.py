@@ -31,7 +31,12 @@ PINNED_PUBLIC_KEY = "wT1TeOTv4opmfWstQXB8mFnLQEPgfQTKqR95ipYqaHk="
 SIGNING_KEY_B64_ENV = "ANALECT_SIGNING_KEY_B64"
 ED25519_PKCS8_PREFIX = bytes.fromhex("302e020100300506032b657004220420")
 MANIFEST_SCHEMA = {"major": 1, "minor": 0}
-MIN_READER_VERSION = "0.1.0"
+# The oldest app that may read this catalog. 0.11.0 (released as v0.11.0-beta)
+# is the first that reads square dances; older apps skip them silently, which
+# would install an incomplete collection, and the manifest has no
+# per-collection squares capability. Raised from 0.1.0 by Hudson's ruling of
+# 2026-12-04; apps before 0.11.0 are told to update.
+MIN_READER_VERSION = "0.11.0"
 COLLECTION_DIR = re.compile(r"^(?P<id>[a-z0-9]+(?:-[a-z0-9]+)*)-(?P<suffix>[0-9]+)$")
 SEMVER = re.compile(
     r"^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)"

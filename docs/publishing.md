@@ -119,6 +119,12 @@ stopped every already-installed app from seeing any collection at all.
 A published collection should therefore state the minimum schema version it
 requires.
 
+The manifest's `minReaderVersion` is the oldest app that may read the catalog
+at all. It is 0.11.0 (released as v0.11.0-beta), the first app that reads
+square dances: an older app skips a square silently and would install an
+incomplete collection, and the manifest has no per-collection capability for
+squares. An app below it is told to update rather than shown the catalog.
+
 ## Generated artifact and site publishing
 
 The Pages artifact contains:

@@ -52,7 +52,7 @@ class PublicationTest(unittest.TestCase):
         result = self.generate_sample()
         manifest = json.loads(result["manifest"].read_text(encoding="utf-8"))
         self.assertEqual(manifest["manifestSchema"], {"major": 1, "minor": 0})
-        self.assertEqual(manifest["minReaderVersion"], "0.1.0")
+        self.assertEqual(manifest["minReaderVersion"], "0.11.0")
         entry = manifest["collections"][0]
         archive = self.root / "site" / "collections" / "foda-1-1" / "archive.json"
         archive_bytes = archive.read_bytes()
