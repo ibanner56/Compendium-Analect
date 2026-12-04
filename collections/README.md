@@ -25,6 +25,9 @@ The `easy-contras` collection (*Easy Contra Dances, Compiled by Michael
 Fuerst*) is published as `easy-contras-1` and `easy-contras-2`, which
 supersedes it with one figure corrected.
 
+The `the-seattle-collection` collection (*The Seattle Collection*) is a list
+of dances rather than a book, in `the-seattle-collection-1`.
+
 Each version directory also contains the publication inputs:
 
 ```
