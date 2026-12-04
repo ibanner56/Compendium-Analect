@@ -3,7 +3,7 @@
   "version": "1",
   "title": "Midwest Folklore and other dances",
   "archive": "collections/midwest-folklore-1/archive.json",
-  "requiresCapabilities": [],
+  "requiresCapabilities": ["compositePhraseStructureV1"],
   "permission": {
     "grantedBy": "No grant: choreography only",
     "basis": "Choreography only",
