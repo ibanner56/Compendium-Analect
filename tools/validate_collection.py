@@ -66,6 +66,8 @@ DANCE_FIELDS = {
     "alternateTitles": ATTRIBUTION,
     "interpreterIds": ATTRIBUTION,
     "interpretedOn": ATTRIBUTION,
+    # An English dance's index number in Barnes's book: a citation.
+    "barnesReference": ATTRIBUTION,
     "hook": COMMENTARY,
     "callingNotes": COMMENTARY,
     "walkthrough": COMMENTARY,
@@ -76,6 +78,7 @@ DANCE_FIELDS = {
     "musicalKey": COMMENTARY,
     "status": LOCAL,
     "level": LOCAL,
+    "difficultyLevelId": LOCAL,
     "mixedLevel": LOCAL,
     "rating": LOCAL,
     "tagIds": LOCAL,
@@ -85,6 +88,11 @@ DANCE_FIELDS = {
 }
 
 COMMENTARY_FIELDS = {k for k, v in DANCE_FIELDS.items() if v == COMMENTARY}
+
+# Free text classified as choreography or attribution. Like figure notes, the
+# gate cannot tell transcription from prose in these slots, so every value is
+# shown to the reviewer.
+REVIEWED_TEXT_FIELDS = ("repeatOrderText", "newPartnerText", "alternateTitles")
 
 # A collection directory's version suffix is visible in the path on purpose,
 # so which version something is can be read off a file path alone.
@@ -244,6 +252,7 @@ def validate_archive(archive_path: pathlib.Path, declaration):
     unclassified = set()
     figure_notes = 0
     container_titles = []
+    reviewed_text = []
 
     for dance in dances:
         if not isinstance(dance, dict):
@@ -257,6 +266,13 @@ def validate_archive(archive_path: pathlib.Path, declaration):
                 continue
             if kind == COMMENTARY and is_present(value) and key not in covered:
                 uncovered.setdefault(key, []).append(title)
+
+        for key in REVIEWED_TEXT_FIELDS:
+            value = dance.get(key)
+            values = value if isinstance(value, list) else [value]
+            reviewed_text.extend(
+                (title, key, str(v)) for v in values if is_present(v)
+            )
 
         raw_figures = dance.get("figures")
         if raw_figures is not None and not isinstance(raw_figures, list):
@@ -316,6 +332,16 @@ def validate_archive(archive_path: pathlib.Path, declaration):
             f"{len(container_titles)} container title(s) present - "
             "transcription, not gated. Reviewer: confirm none are author "
             f"commentary:\n{listed}"
+        )
+    if reviewed_text:
+        listed = "\n".join(
+            f"    - {_shown(str(dance_title))} ({key}): \"{_shown(text)}\""
+            for dance_title, key, text in reviewed_text
+        )
+        notes.append(
+            f"{len(reviewed_text)} free-text value(s) in "
+            f"{', '.join(REVIEWED_TEXT_FIELDS)} - transcription, not gated. "
+            f"Reviewer: confirm none are author commentary:\n{listed}"
         )
     return notes
 

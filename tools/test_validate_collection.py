@@ -298,10 +298,11 @@ class GateTest(unittest.TestCase):
                     squareKind="main",
                     repeatOrder="other",
                     repeatOrderText="heads, sides, heads, sides",
-                    newPartner="corner",
-                    newPartnerText="",
-                    singing=False,
-                    freeForm=False,
+                    newPartner="other",
+                    newPartnerText="the robin on the lark's left",
+                    singing=True,
+                    freeForm=True,
+                    barnesReference="12",
                     meter="3/4",
                     alternateTitles=["Other Name"],
                     interpreterIds=["a2"],
@@ -310,6 +311,24 @@ class GateTest(unittest.TestCase):
             ),
             None,
         )
+
+    def test_square_free_text_is_shown_to_the_reviewer(self):
+        # Free text the gate cannot judge must reach a human, as container
+        # titles do. Mutation caught: classifying the field and moving on.
+        notes = validate_archive(
+            self.write_archive(
+                dance(
+                    form="square",
+                    repeatOrder="other",
+                    repeatOrderText="heads, sides, then all four",
+                    alternateTitles=["Other Name"],
+                )
+            ),
+            None,
+        )
+        joined = "\n".join(notes)
+        self.assertIn("heads, sides, then all four", joined)
+        self.assertIn("Other Name", joined)
 
     def test_musical_key_without_declaration_FAILS(self):
         # A tune's key names music, not choreography: held to the tunes
