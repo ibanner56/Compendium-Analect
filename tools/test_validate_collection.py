@@ -287,6 +287,37 @@ class GateTest(unittest.TestCase):
             validate_archive(archive, None)
         self.assertIn("someNewAppField", str(ctx.exception))
 
+    def test_square_and_meter_fields_pass(self):
+        # compendium_core v0.11.0-beta writes these for a square or an English
+        # waltz. They are structure, so a choreography-only archive carrying
+        # them must pass with no declaration.
+        validate_archive(
+            self.write_archive(
+                dance(
+                    form="square",
+                    squareKind="main",
+                    repeatOrder="other",
+                    repeatOrderText="heads, sides, heads, sides",
+                    newPartner="corner",
+                    newPartnerText="",
+                    singing=False,
+                    freeForm=False,
+                    meter="3/4",
+                    alternateTitles=["Other Name"],
+                    interpreterIds=["a2"],
+                    interpretedOn="1990",
+                )
+            ),
+            None,
+        )
+
+    def test_musical_key_without_declaration_FAILS(self):
+        # A tune's key names music, not choreography: held to the tunes
+        # standard, so it needs a declaration like any commentary.
+        with self.assertRaises(Failure) as ctx:
+            validate_archive(self.write_archive(dance(musicalKey="G")), None)
+        self.assertIn("musicalKey", str(ctx.exception))
+
     def test_empty_commentary_is_not_flagged(self):
         # An empty string / empty list is absence, not content.
         validate_archive(

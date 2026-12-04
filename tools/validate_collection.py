@@ -43,17 +43,37 @@ DANCE_FIELDS = {
     "phraseStructure": CHOREOGRAPHY,
     "figures": CHOREOGRAPHY,
     "mixer": CHOREOGRAPHY,
+    # Square structure (compendium_core v0.11.0-beta, ADR-007). The two
+    # "...Text" fields hold the source's own words for an order or partner
+    # change the enum lacks: transcription of choreography, like a figure note.
+    "squareKind": CHOREOGRAPHY,
+    "repeatOrder": CHOREOGRAPHY,
+    "repeatOrderText": CHOREOGRAPHY,
+    "newPartner": CHOREOGRAPHY,
+    "newPartnerText": CHOREOGRAPHY,
+    "singing": CHOREOGRAPHY,
+    "freeForm": CHOREOGRAPHY,
+    # The time signature (e.g. "3/4" for a waltz) sets how beats count as
+    # bars: structure, like phraseStructure.
+    "meter": CHOREOGRAPHY,
     "authorIds": ATTRIBUTION,
     "sourceCitations": ATTRIBUTION,
     "composedOn": ATTRIBUTION,
     "revisedOn": ATTRIBUTION,
     "provenance": ATTRIBUTION,
+    # Other names for the dance, and who interpreted it and when: facts about
+    # the dance, like its authors.
+    "alternateTitles": ATTRIBUTION,
+    "interpreterIds": ATTRIBUTION,
+    "interpretedOn": ATTRIBUTION,
     "hook": COMMENTARY,
     "callingNotes": COMMENTARY,
     "walkthrough": COMMENTARY,
     "customFields": COMMENTARY,
     "links": COMMENTARY,
     "tunes": COMMENTARY,
+    # The tune's key names music, not choreography: held to the tunes standard.
+    "musicalKey": COMMENTARY,
     "status": LOCAL,
     "level": LOCAL,
     "mixedLevel": LOCAL,
