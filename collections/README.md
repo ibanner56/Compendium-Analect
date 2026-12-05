@@ -30,6 +30,10 @@ compiled by Michael Fuerst) is published the same way, as
 `midwest-folklore-1`: choreography only, with no permission grant. Its 3
 squares and its English waltz need app 0.11.0 or later.
 
+The `son-of-shadrack` collection (*Son of Shadrack and Other Dances*, Tony
+Parkes) is published the same way, as `son-of-shadrack-1`: choreography only,
+with no permission grant. Its 11 squares need app 0.11.0 or later.
+
 Each version directory also contains the publication inputs:
 
 ```
