@@ -25,6 +25,11 @@ The `easy-contras` collection (*Easy Contra Dances, Compiled by Michael
 Fuerst*) is published as `easy-contras-1` and `easy-contras-2`, which
 supersedes it with one figure corrected.
 
+The `midwest-folklore` collection (*Midwest Folklore and other dances*,
+compiled by Michael Fuerst) is published the same way, as
+`midwest-folklore-1`: choreography only, with no permission grant. Its 3
+squares and its English waltz need app 0.11.0 or later.
+
 Each version directory also contains the publication inputs:
 
 ```
