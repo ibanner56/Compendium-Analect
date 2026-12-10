@@ -34,6 +34,9 @@ The `son-of-shadrack` collection (*Son of Shadrack and Other Dances*, Tony
 Parkes) is published the same way, as `son-of-shadrack-1`: choreography only,
 with no permission grant. Its 11 squares need app 0.11.0 or later.
 
+The `the-seattle-collection` collection (*The Seattle Collection*) is a list
+of dances rather than a book, in `the-seattle-collection-1`.
+
 Each version directory also contains the publication inputs:
 
 ```

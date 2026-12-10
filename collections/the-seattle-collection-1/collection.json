@@ -1,0 +1,14 @@
+{
+  "collectionId": "the-seattle-collection",
+  "version": "1",
+  "title": "The Seattle Collection",
+  "archive": "collections/the-seattle-collection-1/archive.json",
+  "requiresCapabilities": ["compositePhraseStructureV1"],
+  "permission": {
+    "grantedBy": "No grant: choreography only",
+    "basis": "Choreography only",
+    "termsUrl": "",
+    "coversFields": []
+  },
+  "license": "NONE"
+}
