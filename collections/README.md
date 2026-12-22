@@ -16,8 +16,9 @@ The `foda-1` collection is published by the Pages workflow at
 <https://analect.callerscompendium.com/collections/manifest.json>, in three
 versions: `foda-1-1`, `foda-1-2`, which supersedes it, and `foda-1-3`, which
 supersedes `foda-1-2`. The feed is
-signed with a detached Ed25519 signature and contains immutable, dance-only v1
-archives for CallersCompendium PR #1007.
+signed with a detached Ed25519 signature and contains immutable, dance-only
+archives (Caller's Compendium archive format, schemaVersion 1 to 8; the
+encoder writes the lowest version a file needs) for CallersCompendium PR #1007.
 
 The `foda-2` collection (*Free and Open Dancing for All Vol. 2*) is published
 the same way, as `foda-2-1` and `foda-2-2`, which supersedes it.
@@ -27,17 +28,18 @@ Fuerst*) is published as `easy-contras-1`, `easy-contras-2`, which
 supersedes it with one figure corrected, and `easy-contras-3`, which supersedes
 `easy-contras-2`.
 
-`easy-contras-3`, `foda-1-3` and `foda-2-2` are built with compendium_core
-v1.0.0, and the catalog as a whole needs app 1.0.0 or later.
-
 The `midwest-folklore` collection (*Midwest Folklore and other dances*,
 compiled by Michael Fuerst) is published the same way, as
 `midwest-folklore-1`: choreography only, with no permission grant. Its 3
-squares and its English waltz need app 0.11.0 or later.
+squares and its English waltz first became readable in app 0.11.0.
 
 The `son-of-shadrack` collection (*Son of Shadrack and Other Dances*, Tony
 Parkes) is published the same way, as `son-of-shadrack-1`: choreography only,
-with no permission grant. Its 11 squares need app 0.11.0 or later.
+with no permission grant. Its 11 squares first became readable in app 0.11.0.
+
+`easy-contras-3`, `foda-1-3` and `foda-2-2` are built with compendium_core
+v1.0.0. Since they were published the catalog as a whole needs app 1.0.0 or
+later (the manifest's `minReaderVersion`): an older app is told to update.
 
 Each version directory also contains the publication inputs:
 

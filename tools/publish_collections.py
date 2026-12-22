@@ -37,7 +37,7 @@ MANIFEST_SCHEMA = {"major": 1, "minor": 0}
 # mirror mad robin and pass through, and others): 0.11 rejects them, and the
 # manifest has no per-collection capability for them. Raised from 0.11.0 (the
 # first app that reads square dances, Hudson's ruling of 2026-12-04) by
-# Hudson's ruling of 2026-12-22 ("plan to require that stable app version").
+# Hudson's ruling of 2026-12-21 ("plan to require that stable app version").
 # Apps before 1.0.0, including 1.0.0-beta builds, are told to update.
 MIN_READER_VERSION = "1.0.0"
 COLLECTION_DIR = re.compile(r"^(?P<id>[a-z0-9]+(?:-[a-z0-9]+)*)-(?P<suffix>[0-9]+)$")
