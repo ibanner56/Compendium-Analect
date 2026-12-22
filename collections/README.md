@@ -13,17 +13,19 @@ The naming suffix is deliberately visible rather than hidden in metadata, so it
 is obvious from a file path alone which version something is.
 
 The `foda-1` collection is published by the Pages workflow at
-<https://analect.callerscompendium.com/collections/manifest.json>, in two
-versions: `foda-1-1` and `foda-1-2`, which supersedes it. The feed is
+<https://analect.callerscompendium.com/collections/manifest.json>, in three
+versions: `foda-1-1`, `foda-1-2`, which supersedes it, and `foda-1-3`, which
+supersedes `foda-1-2`. The feed is
 signed with a detached Ed25519 signature and contains immutable, dance-only v1
 archives for CallersCompendium PR #1007.
 
 The `foda-2` collection (*Free and Open Dancing for All Vol. 2*) is published
-the same way, as `foda-2-1`.
+the same way, as `foda-2-1` and `foda-2-2`, which supersedes it.
 
 The `easy-contras` collection (*Easy Contra Dances, Compiled by Michael
-Fuerst*) is published as `easy-contras-1` and `easy-contras-2`, which
-supersedes it with one figure corrected.
+Fuerst*) is published as `easy-contras-1`, `easy-contras-2`, which
+supersedes it with one figure corrected, and `easy-contras-3`, which supersedes
+`easy-contras-2`.
 
 The `midwest-folklore` collection (*Midwest Folklore and other dances*,
 compiled by Michael Fuerst) is published the same way, as
