@@ -120,10 +120,14 @@ A published collection should therefore state the minimum schema version it
 requires.
 
 The manifest's `minReaderVersion` is the oldest app that may read the catalog
-at all. It is 0.11.0 (released as v0.11.0-beta), the first app that reads
-square dances: an older app skips a square silently and would install an
-incomplete collection, and the manifest has no per-collection capability for
-squares. An app below it is told to update rather than shown the catalog.
+at all. It is 1.0.0, the first stable release and the first app that reads the
+figure details compendium_core v1.0.0 writes (taxonomy v41: a star promenade's
+center and centerHand, the mirror mad robin and pass through, and others).
+Before that it was 0.11.0 (released as v0.11.0-beta), the first app that reads
+square dances. An older app skips a square silently and rejects the v41
+details, so it would install an incomplete collection, and the manifest has no
+per-collection capability for either. An app below the minimum, including a
+1.0.0-beta build, is told to update rather than shown the catalog.
 
 ## Generated artifact and site publishing
 

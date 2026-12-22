@@ -1,0 +1,14 @@
+{
+  "collectionId": "foda-1",
+  "version": "3",
+  "title": "Free and Open Dancing for All",
+  "archive": "collections/foda-1-3/archive.json",
+  "requiresCapabilities": ["compositePhraseStructureV1"],
+  "supersedes": "foda-1-2",
+  "permission": {
+    "grantedBy": "Isaac Banner",
+    "termsUrl": "https://contra.dance/foda",
+    "coversFields": ["callingNotes", "walkthrough", "links"]
+  },
+  "license": "CC0-1.0"
+}
