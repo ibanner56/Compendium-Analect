@@ -27,6 +27,9 @@ Fuerst*) is published as `easy-contras-1`, `easy-contras-2`, which
 supersedes it with one figure corrected, and `easy-contras-3`, which supersedes
 `easy-contras-2`.
 
+`easy-contras-3`, `foda-1-3` and `foda-2-2` are built with compendium_core
+v1.0.0, and the catalog as a whole needs app 1.0.0 or later.
+
 The `midwest-folklore` collection (*Midwest Folklore and other dances*,
 compiled by Michael Fuerst) is published the same way, as
 `midwest-folklore-1`: choreography only, with no permission grant. Its 3
