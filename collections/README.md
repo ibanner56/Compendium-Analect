@@ -42,7 +42,8 @@ v1.0.0. Since they were published the catalog as a whole needs app 1.0.0 or
 later (the manifest's `minReaderVersion`): an older app is told to update.
 
 The `the-seattle-collection` collection (*The Seattle Collection*) is a list
-of dances rather than a book, in `the-seattle-collection-1`.
+of dances rather than a book, in `the-seattle-collection-1`, built with
+compendium_core v1.0.0.
 
 Each version directory also contains the publication inputs:
 
