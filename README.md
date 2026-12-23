@@ -9,7 +9,7 @@ Published collections of contra dance choreography, prepared for import into
 Served from **<https://analect.callerscompendium.com/>**.
 
 > **Status: published.** The `foda-1` collection (`foda-1-1`, superseded by
-> `foda-1-2`, then `foda-1-3`), the `foda-2` collection (`foda-2-1`, superseded
+> `foda-1-2`, then `foda-1-3` and `foda-1-4`), the `foda-2` collection (`foda-2-1`, superseded
 > by `foda-2-2`), the `easy-contras` collection (`easy-contras-1`, superseded by
 > `easy-contras-2`, then `easy-contras-3`), the
 > `midwest-folklore` collection (`midwest-folklore-1`) and the `son-of-shadrack`
