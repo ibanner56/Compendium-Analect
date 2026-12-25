@@ -1,0 +1,14 @@
+{
+  "collectionId": "northwest",
+  "version": "1",
+  "title": "Contra Dancing in the Northwest",
+  "archive": "collections/northwest-1/archive.json",
+  "requiresCapabilities": [],
+  "permission": {
+    "grantedBy": "No grant: choreography only",
+    "basis": "Choreography only",
+    "termsUrl": "",
+    "coversFields": []
+  },
+  "license": "NONE"
+}
