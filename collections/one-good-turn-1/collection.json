@@ -1,0 +1,14 @@
+{
+  "collectionId": "one-good-turn",
+  "version": "1",
+  "title": "One Good Turn Deserves Another",
+  "archive": "collections/one-good-turn-1/archive.json",
+  "requiresCapabilities": [],
+  "permission": {
+    "grantedBy": "No grant: choreography only",
+    "basis": "Choreography only",
+    "termsUrl": "",
+    "coversFields": []
+  },
+  "license": "NONE"
+}
