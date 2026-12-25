@@ -38,6 +38,11 @@ The `son-of-shadrack` collection (*Son of Shadrack and Other Dances*, Tony
 Parkes) is published the same way, as `son-of-shadrack-1`: choreography only,
 with no permission grant. Its 11 squares first became readable in app 0.11.0.
 
+The `one-good-turn` collection (*One Good Turn Deserves Another*, Melanie
+Axel-Lute, 2006) is published the same way, as `one-good-turn-1`:
+choreography only, with no permission grant. Its 61 dances are built with
+compendium_core v1.0.0.
+
 `easy-contras-3`, `foda-1-3`, `foda-1-4` and `foda-2-2` are built with compendium_core
 v1.0.0. Since they were published the catalog as a whole needs app 1.0.0 or
 later (the manifest's `minReaderVersion`): an older app is told to update.
