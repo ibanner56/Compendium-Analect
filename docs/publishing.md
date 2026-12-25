@@ -88,8 +88,8 @@ the archive content and propagates this capability into the signed manifest.
 ## Permission and licence coverage
 
 CI fails a collection that carries written commentary — `hook`, `callingNotes`,
-`walkthrough`, or free-text custom fields — **without** a permission or licence
-declaration.
+`walkthrough`, free-text custom fields, `links`, `tunes` or `musicalKey` —
+**without** a permission or licence declaration.
 
 The gate **fails**; it does not silently strip. A strip would let a contributor
 believe they had published notes that had in fact vanished.

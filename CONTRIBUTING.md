@@ -42,6 +42,7 @@ these fields:
 - `callingNotes`
 - `walkthrough`
 - custom fields carrying free text
+- `links`, `tunes` and `musicalKey`, which the gate also counts as commentary
 
 A collection may include them **only** when it carries a permission or licence
 declaration that names who granted the permission and on what terms, and that

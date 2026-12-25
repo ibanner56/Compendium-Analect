@@ -57,13 +57,17 @@ Each version directory also contains the publication inputs:
 collections/foda-1-2/
   archive.json       # app export; source metadata is mapped out for v1
   collection.json    # immutable identity, title, capabilities, licence
-  permission.json    # grantor, basis, and commentary-field coverage
+  permission.json    # who granted commentary, on what terms, and which fields
 ```
 
+`permission.json` is only present when a collection carries commentary. A
+choreography-only collection records "No grant: choreography only" in the
+`permission` object of its `collection.json` instead.
+
 The generated archive contains dances and only the choreographers they
-reference. Programs, venues, published sources, tags, custom fields, source
-citations, and embedded published-collection provenance are refused by the
-publication gate. Commentary is never silently removed: every populated
+reference. The publisher maps published sources, source citations and import
+provenance out of it. Programs, venues, tags, custom fields, and embedded
+published-collection provenance are refused by the publication gate. Commentary is never silently removed: every populated
 publishable field must be covered by the permission declaration, and custom
 field content is refused because the app's v1 reader does not import it.
 
