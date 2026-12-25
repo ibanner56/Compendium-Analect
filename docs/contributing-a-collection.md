@@ -7,8 +7,12 @@ version suffix** (`barnes-1`, `barnes-2`), containing:
 collections/<id>-<version>/
   archive.json        required — a Caller's Compendium archive
   collection.json     required — immutable id, SemVer version, title, licence
-  permission.json     required — manifest permission and commentary coverage
+  permission.json     optional — a permission grant that covers commentary
 ```
+
+The manifest needs a permission record for every collection. It comes from
+`permission.json` when that file exists, and otherwise from a `permission`
+object in `collection.json` (see [Declaring permission](#declaring-permission)).
 
 Open a pull request. The **Collection gate** runs automatically and must pass.
 
@@ -17,7 +21,8 @@ Open a pull request. The **Collection gate** runs automatically and must pass.
 **Written commentary with no permission covering it.** Dance choreography is
 not copyrightable (US Copyright Office, *Compendium of Practices*), so figures
 publish freely. The prose *around* a dance — `hook`, `callingNotes`,
-`walkthrough`, custom fields — remains the author's intellectual property.
+`walkthrough`, custom fields, `links`, `tunes` and `musicalKey` — remains the
+author's intellectual property.
 
 The gate **fails**; it never strips. A silent strip would let you believe you
 had published notes that had in fact vanished.
@@ -36,13 +41,18 @@ a digest stay valid forever and keeps a user's record of what they imported
 permanently true.
 
 The v1 publication archive contains dances and referenced choreographers only.
-Non-empty programs, venues, published sources, tags, top-level custom fields,
-dance custom fields, and source citations are rejected, as are unknown
-top-level entities, missing or duplicate dance ids, unreferenced choreographers,
-and embedded published-collection provenance. Composite phrase structures must
-declare `compositePhraseStructureV1` in `collection.json`.
+Non-empty programs, venues, tags, top-level custom fields and dance custom
+fields are rejected, as are unknown top-level entities, missing or duplicate
+dance ids, unreferenced choreographers, and embedded published-collection
+provenance. A source archive may carry `publishedSources`, dance
+`sourceCitations` (the book a dance came from) and the import record in
+`provenance`: the publisher removes them when it writes the v1 archive, so they are not
+published. Composite phrase structures must list
+`compositePhraseStructureV1` in `requiresCapabilities` in `collection.json`.
 
 ## Declaring permission
+
+A collection with commentary declares who granted it in `permission.json`:
 
 ```json
 {
@@ -60,6 +70,26 @@ present**. It cannot check that the claim is **true** — a human reviewer must
 still agree. **A green check is not a legal opinion.**
 
 If you are not the author, say who granted permission and how you obtained it.
+
+A collection with **no** commentary has nothing to grant, so it has no
+`permission.json`: the gate refuses one whose `coversFields` is empty. Instead,
+it records the absence of a grant in `collection.json`, as
+`son-of-shadrack-1` and `northwest-1` do:
+
+```json
+"permission": {
+  "grantedBy": "No grant: choreography only",
+  "basis": "Choreography only",
+  "termsUrl": "",
+  "coversFields": []
+},
+"license": "NONE"
+```
+
+A `permission.json` must have every key shown above. The `permission` object
+in `collection.json` needs `grantedBy` (or `grantor`) and `basis` (or `role`)
+as non-empty strings, and `holder` defaults to `grantedBy`. Either way,
+`collection.json` needs a non-empty `license`.
 
 ## Figure notes
 
