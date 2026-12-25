@@ -13,9 +13,9 @@ Served from **<https://analect.callerscompendium.com/>**.
 > by `foda-2-2`), the `easy-contras` collection (`easy-contras-1`, superseded by
 > `easy-contras-2`, then `easy-contras-3`), the
 > `midwest-folklore` collection (`midwest-folklore-1`), the `son-of-shadrack`
-> collection (`son-of-shadrack-1`) and the `one-good-turn` collection
-> (`one-good-turn-1`) are available through
-> the signed feed at
+> collection (`son-of-shadrack-1`), the `one-good-turn` collection
+> (`one-good-turn-1`) and the `northwest` collection (`northwest-1`) are
+> available through the signed feed at
 > [`collections/manifest.json`](https://analect.callerscompendium.com/collections/manifest.json).
 > The Pages workflow generates the feed and immutable archives after the
 > publication gate passes.

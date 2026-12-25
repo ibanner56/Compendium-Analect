@@ -43,6 +43,10 @@ Axel-Lute, 2006) is published the same way, as `one-good-turn-1`:
 choreography only, with no permission grant. Its 61 dances are built with
 compendium_core v1.0.0.
 
+The `northwest` collection (*Contra Dancing in the Northwest*, Penn Fix, 1991)
+is published the same way, as `northwest-1`: choreography only, with no
+permission grant. Its 35 dances are built with compendium_core v1.0.0.
+
 `easy-contras-3`, `foda-1-3`, `foda-1-4` and `foda-2-2` are built with compendium_core
 v1.0.0. Since they were published the catalog as a whole needs app 1.0.0 or
 later (the manifest's `minReaderVersion`): an older app is told to update.
